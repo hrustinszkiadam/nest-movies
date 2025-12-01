@@ -44,8 +44,7 @@ npm run start:dev
 
 A weboldalnak beépített, jelszóval (`password=petrik`) védett seedelési funkciója van. Ez feltölti az adatbázist filmekkel.
 
-A seedelés előtt győződj meg róla, hogy az adatbázis elérhető és a sémaváltozások alkalmazva lettek.
-A jelszót ehhez a `.env` fájlban is megadhatod a `SEED_PASSWORD` változóval.
+> A seedelés előtt győződj meg róla, hogy az adatbázis elérhető és a sémaváltozások alkalmazva lettek. A jelszót ehhez a `.env` fájlban is megadhatod a `SEED_PASSWORD` változóval.
 
 Nyisd meg a böngészőt és navigálj a következő URL-re: `http://localhost:3000/seed?password=petrik` (vagy a `.env` fájlban megadott jelszóra).
 
