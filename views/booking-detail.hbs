@@ -1,0 +1,29 @@
+<html lang='en'>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+    <link rel='stylesheet' href='/style.css' />
+    <title>Booking Detail</title>
+  </head>
+  <body class='flex min-h-screen flex-col gap-8 justify-center items-center antialiased bg-gray-200'>
+    {{#if success}}
+      <h1 class='text-green-600 text-5xl font-bold mb-4 tracking-wide'>Successful Booking!</h1>
+    {{/if}}
+    <h2 class="{{#if success}} text-3xl font-semibold tracking-wider {{else}} text-4xl font-bold tracking-wide {{/if}}">Booking Details</h2>
+    <div class="bg-white shadow-xl py-8 px-16 rounded-xl flex flex-col gap-4 text-lg text-pretty tracking-widest">
+      <span><strong class="mr-2">ID:</strong> {{booking.id}}</span>
+      <span><strong class="mr-2">Name:</strong> {{booking.name}}</span>
+      <span><strong class="mr-2">Email:</strong> {{booking.email}}</span>
+      <span><strong class="mr-2">Movie:</strong> {{booking.movie.title}}</span>
+      <span><strong class="mr-2">Date:</strong> {{formatDate booking.date}}</span>
+      <span><strong class="mr-2">Seats:</strong> {{booking.seats}}</span>
+    </div>
+    <a href='/'>
+      <button
+        class='px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg transition tracking-wide text-lg'
+      >
+        Go to Home
+      </button>
+    </a>
+  </body>
+</html>

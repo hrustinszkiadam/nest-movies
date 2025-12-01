@@ -1,0 +1,26 @@
+<html lang='en'>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+    <link rel='stylesheet' href='/style.css' />
+    <title>{{title}}</title>
+  </head>
+  <body
+    class='flex min-h-screen justify-center items-center text-center flex-col antialiased'
+  >
+    {{#if error}}
+      <h1 class='text-5xl font-bold mb-4 text-red-600 tracking-wide'>Error</h1>
+      <p class='text-red-400 text-2xl tracking-wider'>{{error}}</p>
+    {{else}}
+      <h1 class='text-5xl font-bold mb-4 text-green-600 tracking-wide'>Success</h1>
+      <p class='text-2xl tracking-wider'>Database Seeded Successfully!</p>
+    {{/if}}
+    <a href='/'>
+      <button
+        class='mt-8 px-6 py-3 {{#if error}} bg-red-400 hover:bg-red-600 {{else}} bg-green-600 hover:bg-green-700 {{/if}} text-white rounded-lg transition text-lg tracking-wide'
+      >
+        Go to Home
+      </button>
+    </a>
+  </body>
+</html>
